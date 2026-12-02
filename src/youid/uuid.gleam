@@ -545,7 +545,7 @@ pub fn to_base64(uuid: Uuid) -> String {
 /// Supports unpadded 22 character uuids and padded 24 character uuids.
 ///
 pub fn from_base64(in: String) -> Result(Uuid, Nil) {
-  use padded <- result.try(case string.byte_size(in) {
+  use padded <- result.try(case string.code_unit_size(in) {
     22 -> Ok(in <> "==")
     24 -> Ok(in)
     _ -> Error(Nil)

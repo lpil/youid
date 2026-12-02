@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.6.2 - 2026-12-02
+
+- Updated for `gleam_stdlib` v1.3.0.
+
 ## v1.6.1 - 2026-11-10
 
 - Used bits-size for numbers too large for the JavaScript runtime to eliminate
